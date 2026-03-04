@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    scroll-behavior: smooth;
+}
+body{
+    min-height: 100vh;
+    background-image:url(images/benyamin-bohlouli-YunbLV6fGig-unsplash.jpg);
+    background-size: cover;
+    background-position:center;
+    position: relative;
+    font-family: 'Poppins';
+}
+nav{
+    display: flex;
+    flex-direction: column;
+    align-items: right;
+    justify-content: space-between;
+    margin-left: 10px;
+    margin-right: 4em;
+    top: 3em;
+    bottom: 1em;
+}
+.food{
+    display:flex;
+    justify-content: space-between;
+    position: relative;
+    
+}
+.text-line{
+    width: 10%;
+    height: 2px;
+    background: whitesmoke;
+    align-items: right;
+    margin-left: 10px auto;
+    margin-right: 0.02em;
+    margin-bottom: 2em;
+    margin-top: 2em;
+}
+ul{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    gap: 0em; 
+}
+nav a i{
+    margin-right:8px;
+}
+nav ul a{
+    color: white;
+}
+.logo{
+    text-align: right;
+    color:white;
+    top:15px;
+    right:40px;
+    display:flex;
+    flex-direction:column;
+    justify-content: space-between;
+    flex: 1;
+    font-size:30px ;
+}
+.btn{
+    padding: 0.5em 1em;
+    position:absolute;
+    color: white;
+    top: 50%;
+    left: 30%;
+    z-index: 2;
+    transform: translate(50% ,50%);
+    font-weight: 500;
+    letter-spacing: 1px;
+    border-radius: 0.5em;
+    font-size: 1.1em;
+    border:none;
+    margin:20px auto;
+    cursor: pointer;
+    align-items: center;
+    background-color: red;
+}
+#menu{
+    color: white;
+    font-size: 3em;
+    display: none;
+}
+section{
+    min-height: 100vh;
+    padding: 5% 15%;
+}
+#Home{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3em;
+    color: white;
+}
+section {
+    padding: 80px 40px;
+}
+
+.services {
+    background-color: #111;
+    color: white;
+}
+
+.contact {
+    background-color: #222;
+    color: white;
+}
+
